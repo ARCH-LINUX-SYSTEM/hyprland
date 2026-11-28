@@ -1,24 +1,26 @@
 {
-    "ai": {
-        "model": ""
-    },
     "appearance": {
         "accent": "#007AFF",
-        "blur": true,
-        "dynamicColors": true,
+        "blur": false,
+        "darkerBars": true,
+        "dynamicColors": false,
         "glass": {
             "bar": true,
             "dock": true,
             "panels": true,
             "windows": false
         },
-        "iconTheme": "papirus",
+        "iconTheme": "mactahoe",
         "lightFrom": "07:00",
         "lightTo": "18:00",
+        "liquid": true,
         "mode": "dark",
-        "panelOpacity": 0.86,
+        "panelOpacity": 0.4,
+        "scrollBars": "scrolling",
+        "scrollJump": false,
         "textScale": 1,
         "wallpaper": "/home/haidangphan/Pictures/Wallpapers/quantum-silk-light.png",
+        "wallpaperTint": true,
         "windowOpacity": 0.9
     },
     "apps": {
@@ -26,72 +28,138 @@
         ],
         "login": [
         ],
+        "order": [
+            "qvidcap",
+            "qv4l2",
+            "nvim",
+            "kitty",
+            "htop",
+            "kiri",
+            "quantum-learn",
+            "org.pulseaudio.pavucontrol",
+            "brave-browser",
+            "herdr-app",
+            "thunar-settings",
+            "blueman-manager",
+            "nm-connection-editor",
+            "xfce4-about",
+            "firefox",
+            "me.farshed.Wu",
+            "org.gnome.Nautilus",
+            "quantum-personalize",
+            "quantum-activitymonitor",
+            "org.fcitx.fcitx5-migrator",
+            "thunar-volman-settings",
+            "rofi-theme-selector",
+            "org.gnome.Papers",
+            "claude-agenthq",
+            "thunar-bulk-rename",
+            "cursor",
+            "thunar",
+            "org.gnome.FileRoller",
+            "quantum-assistant",
+            "btop",
+            "fcitx5-configtool",
+            "kbd-layout-viewer5",
+            "quantum-store",
+            "rofi",
+            "yazi",
+            "blueman-adapters"
+        ],
         "shown": [
         ],
         "usage": {
             "brave-browser": {
-                "n": 33,
-                "t": 1795005024780
+                "n": 57,
+                "t": 1795870182298
             },
             "claude-agenthq": {
-                "n": 8,
-                "t": 1795009925158
+                "n": 10,
+                "t": 1795519319037
+            },
+            "coccoc-browser": {
+                "n": 2,
+                "t": 1795862955170
             },
             "cursor": {
-                "n": 3,
-                "t": 1794924565935
+                "n": 13,
+                "t": 1795787357324
             },
             "fcitx5-configtool": {
                 "n": 1,
                 "t": 1794653351010
             },
             "herdr-app": {
-                "n": 28,
-                "t": 1795009946437
+                "n": 61,
+                "t": 1795870215742
             },
             "htop": {
                 "n": 2,
                 "t": 1794928024408
             },
             "kiri": {
-                "n": 3,
-                "t": 1794960701852
+                "n": 6,
+                "t": 1795839276781
             },
             "kitty": {
-                "n": 10,
-                "t": 1794701533767
+                "n": 13,
+                "t": 1795851567831
+            },
+            "me.farshed.Wu": {
+                "n": 2,
+                "t": 1795854640052
             },
             "nm-connection-editor": {
-                "n": 1,
-                "t": 1794709889500
+                "n": 2,
+                "t": 1795238270751
             },
             "org.gnome.Nautilus": {
-                "n": 8,
-                "t": 1794916177192
+                "n": 15,
+                "t": 1795514344363
             },
             "org.pulseaudio.pavucontrol": {
                 "n": 2,
                 "t": 1794920841103
             },
             "quantum-activitymonitor": {
-                "n": 2,
-                "t": 1794928369973
+                "n": 3,
+                "t": 1795259968167
             },
             "quantum-assistant": {
-                "n": 1,
-                "t": 1794645468343
+                "n": 2,
+                "t": 1795177457633
+            },
+            "quantum-learn": {
+                "n": 24,
+                "t": 1795856218930
             },
             "quantum-personalize": {
-                "n": 20,
-                "t": 1794928058696
+                "n": 50,
+                "t": 1795849774221
+            },
+            "quantum-store": {
+                "n": 2,
+                "t": 1795238376671
             },
             "thunar": {
                 "n": 2,
                 "t": 1794653065268
             },
+            "thunar-bulk-rename": {
+                "n": 1,
+                "t": 1795177480016
+            },
             "thunar-settings": {
                 "n": 1,
                 "t": 1794645451546
+            },
+            "thunar-volman-settings": {
+                "n": 1,
+                "t": 1795177467797
+            },
+            "yazi": {
+                "n": 1,
+                "t": 1795422272369
             }
         }
     },
@@ -99,7 +167,7 @@
         "format24h": true,
         "showDate": true,
         "showSeconds": false,
-        "showWeekday": true
+        "showWeekday": false
     },
     "display": {
         "brightness": 1,
@@ -111,8 +179,9 @@
         "nightTo": "07:00",
         "saturation": 1,
         "scales": {
+            "eDP-1": 1
         },
-        "temperature": 4000
+        "temperature": 2700
     },
     "dock": {
         "align": "center",
@@ -120,7 +189,7 @@
         "autohide": true,
         "floating": true,
         "magnify": true,
-        "magnifyAmount": 0.55,
+        "magnifyAmount": 1,
         "minimizeEffect": "genie",
         "pinned": [
             "kitty",
@@ -128,18 +197,23 @@
             "quantum-activitymonitor",
             "herdr-app",
             "brave-browser",
+            "me.farshed.Wu",
             "org.gnome.Nautilus",
-            "cursor",
+            "kiri",
             "claude-agenthq",
-            "kiri"
+            "quantum-learn"
         ],
         "position": "bottom",
+        "showDownloads": true,
         "showIndicators": true,
         "showSearch": false,
         "showStart": true,
         "showTray": true,
         "showUpdates": true,
-        "size": "large"
+        "size": "large",
+        "stacks": [
+        ],
+        "style": "liquid"
     },
     "keyboard": {
         "layout": "",
@@ -149,11 +223,11 @@
         "variant": ""
     },
     "layout": {
-        "style": "split",
         "topBar": {
             "floating": false,
             "showApp": true,
             "showClaude": true,
+            "showNetSpeed": true,
             "showSpotlight": true,
             "showSysMon": true
         }
@@ -169,7 +243,7 @@
             "stats",
             "notifs"
         ],
-        "showNotifContent": false
+        "showNotifContent": true
     },
     "mouse": {
         "accel": true,
@@ -183,14 +257,16 @@
         "apps": [
             "notify-send",
             "blueman",
-            "Quantum Linux"
+            "Quantum Linux",
+            "Quantum",
+            "Brave"
         ],
         "dnd": false,
         "muted": [
         ]
     },
     "power": {
-        "lowPower": "never"
+        "lowPower": "battery"
     },
     "screensaver": {
         "enabled": true,
@@ -198,9 +274,9 @@
     },
     "sounds": {
         "enabled": true,
-        "pack": "quantum",
+        "pack": "cristal",
         "startup": true,
-        "volume": 0.6,
+        "volume": 0,
         "volumeFeedback": true
     },
     "touchpad": {
@@ -213,25 +289,16 @@
     },
     "ui": {
         "advanced": true,
-        "before": {
-            "accent": "#007AFF",
-            "dynamicColors": true,
-            "mode": "light",
-            "wallpaper": "/home/haidangphan/Pictures/Wallpapers/quantum-silk-light.png"
-        },
         "filesPinned": true,
         "lang": "vi",
-        "page": "bluetooth",
-        "serpApps": "bar",
-        "shell": "caelestial",
-        "style": "custom",
-        "welcomed": true
+        "page": "system",
+        "style": "custom"
     },
     "windows": {
         "animations": "smooth",
         "borderSize": 1,
         "buttonsLeft": true,
-        "corners": "round",
+        "corners": "sharp",
         "doubleClick": "fill",
         "minimizeAnimation": "zoom",
         "openAnimation": "zoom",

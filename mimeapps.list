@@ -1,4 +1,3 @@
-
 [Default Applications]
 text/html=brave-browser.desktop
 x-scheme-handler/http=brave-browser.desktop
@@ -43,3 +42,7 @@ text/x-qml=cael-quicklook.desktop
 text/x-makefile=cael-quicklook.desktop
 text/x-diff=cael-quicklook.desktop
 text/x-ini=cael-quicklook.desktop
+x-scheme-handler/webcal=brave-browser.desktop
+
+[Added Associations]
+video/mp4=swappy.desktop;

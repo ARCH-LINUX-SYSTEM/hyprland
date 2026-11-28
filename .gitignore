@@ -1,0 +1,16 @@
+# Jev router skill dependencies
+.claude/skills/*/node_modules/
+BraveSoftware
+Cursor
+cursor
+QtProject
+coccoc-browser
+coccoc-browser-headless
+dconf
+gtk-3.0
+ibus
+pipewire
+superfile
+wu
+xfce4
+herdr-app

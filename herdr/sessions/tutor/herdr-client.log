@@ -1,0 +1,4 @@
+2026-11-28T07:51:55.281741Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=813603
+2026-11-28T07:51:55.281765Z  INFO herdr::client: connecting to server path=/tmp/herdr-remote-813557-vps-tutor.sock
+2026-11-28T07:51:55.539961Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-28T08:15:34.232258Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=813603

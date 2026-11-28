@@ -26,7 +26,9 @@ CAEL_OWN_HEADER_LIST = {
     { name = "chrome",      re = "google-chrome",   lua = "^google%-chrome$",  kind = "gtk3" },
     { name = "vivaldi",     re = "vivaldi-stable",  lua = "^vivaldi%-stable$", kind = "own"  },
     { name = "gnome",       re = "org\\.gnome\\..+", lua = "^org%.gnome%.",  kind = "adw"  },
+    { name = "herdr",       re = "herdr-app",       lua = "^herdr%-app$",      kind = "own"  },  -- layout my-layout: titlebar none, nut do/vang/xanh ve trong brand block
     { name = "xfce4-about", re = "xfce4-about",     lua = "^xfce4%-about$",    kind = "gtk3" },
+    { name = "cursor",      re = "cursor",          lua = "^cursor$",          kind = "own"  },  -- Cursor tu ve menu bar trong cua so, khong can hyprbars
 }
 -- Muc trong danh sach cho class nay (nil = cua so co thanh hyprbars)
 function cael_own_header(cls)
@@ -108,6 +110,22 @@ hl.plugin.hyprbars.add_button({   -- xanh: zoom 3/4 man hinh <-> full (giong bam
 })
 
 CAEL_BAR_HEIGHT = 30                  -- = bar_height ben duoi
+
+-- Quantum Learn tu ve header co nut cua so -> khong them thanh hyprbars (size/move: rules.lua)
+hl.window_rule({
+    name  = "own-header-quantum-learn",
+    match = { class = "^org\\.quickshell$", title = "^Quantum Learn$" },
+    ["hyprbars:no_bar"] = true,
+})
+
+-- Ajustes del Sistema (modules/personalize) ve nut do/vang/xanh trong barra lateral -> sin hyprbars.
+-- Titulo segun idioma (es/en/vi). Sin barra: y sube 15px para seguir centrada (rules.lua: quickshell-3-4).
+hl.window_rule({
+    name  = "own-header-settings",
+    match = { class = "^org\\.quickshell$", title = "^(Ajustes del Sistema|System Settings|Cài đặt hệ thống)$" },
+    ["hyprbars:no_bar"] = true,
+    move  = "(monitor_w*0.125) (monitor_h*0.125+15)",
+})
 
 -- Rule: app co header rieng -> khong co thanh hyprbars, mo full vung lam viec
 for _, e in ipairs(CAEL_OWN_HEADER_LIST) do
