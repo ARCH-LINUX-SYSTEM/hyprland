@@ -1,0 +1,10 @@
+{
+  "hosts": [
+    {
+      "name": "vps",
+      "host": "vps",
+      "port": 22,
+      "key": ""
+    }
+  ]
+}

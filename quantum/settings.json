@@ -78,8 +78,8 @@
                 "t": 1795519319037
             },
             "coccoc-browser": {
-                "n": 2,
-                "t": 1795862955170
+                "n": 3,
+                "t": 1795877172706
             },
             "cursor": {
                 "n": 13,
@@ -130,16 +130,20 @@
                 "t": 1795177457633
             },
             "quantum-learn": {
-                "n": 24,
-                "t": 1795856218930
+                "n": 25,
+                "t": 1795873598493
             },
             "quantum-personalize": {
-                "n": 50,
-                "t": 1795849774221
+                "n": 53,
+                "t": 1795877305498
             },
             "quantum-store": {
                 "n": 2,
                 "t": 1795238376671
+            },
+            "quantum-vps": {
+                "n": 5,
+                "t": 1795878307172
             },
             "thunar": {
                 "n": 2,
@@ -201,7 +205,8 @@
             "org.gnome.Nautilus",
             "kiri",
             "claude-agenthq",
-            "quantum-learn"
+            "quantum-learn",
+            "quantum-vps"
         ],
         "position": "bottom",
         "showDownloads": true,
@@ -291,7 +296,7 @@
         "advanced": true,
         "filesPinned": true,
         "lang": "vi",
-        "page": "system",
+        "page": "desktop",
         "style": "custom"
     },
     "windows": {
