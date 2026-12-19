@@ -1,0 +1,74 @@
+{
+  "active": "sp3d1cf3bf1907be3b6f00fe0b39ace5de",
+  "spaces": {
+    "sp3d1cf3bf1907be3b6f00fe0b39ace5de": "tb051295ce9fdf6a7281efa1306d25c2f6",
+    "spaf798ee2a8850515d2ce6609be4e047e": "tbaa796a1cd16111affb67fa4067333bab"
+  },
+  "tabs": {
+    "tb051295ce9fdf6a7281efa1306d25c2f6": {
+      "focused": "p80df73a2da5668d1feb1f44929e84c2e",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb6e7184df4ad657afa3b6345766043c16": {
+      "focused": "p86c102121e04610302124e10068b5966",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb7301c83084a9e7ca2123091b5a169afa": {
+      "focused": "pb49bf6fa61ab89bd6a69c0aaa9a6cb96",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb7664481332325cd1ff5a0d3b57de2242": {
+      "focused": "pd9854dd20bf91a45a8688441e8997eb2",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tbaa796a1cd16111affb67fa4067333bab": {
+      "focused": "p8a2877209295a52429512011dc6d724b",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    }
+  },
+  "recent": [],
+  "attention": {
+    "t1": {
+      "word": null,
+      "seen": true
+    },
+    "t2": {
+      "word": null,
+      "seen": true
+    },
+    "t3": {
+      "word": null,
+      "seen": true
+    },
+    "t4": {
+      "word": null,
+      "seen": true
+    },
+    "t5": {
+      "word": null,
+      "seen": true
+    },
+    "t6": {
+      "word": null,
+      "seen": true
+    },
+    "t7": {
+      "word": null,
+      "seen": true
+    },
+    "t8": {
+      "word": null,
+      "seen": true
+    }
+  }
+}
